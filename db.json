@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rohan Niungare",
+      "email": "rohan@example.com",
+      "password": "password123",
+      "role": "employer"
+    },
+    {
+      "id": 2,
+      "name": "rajesh",
+      "email": "rajesh9@gmail.com",
+      "password": "$2b$08$bu7J4g6858lLuCk7CzI99uXgxQagVH2ABANYqMMLab3rRoUE03cxy",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Payal Prakash Delekar",
+      "email": "payal7887@gmail.com",
+      "password": "$2b$08$gYy2JhRXsDT9ewvKNhk9I./rLqwqG49DyRS.lEUoS86elywsprSs6",
+      "role": "user"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Junior Java Developer",
+      "company": "Acme Soft",
+      "location": "Pune",
+      "description": "Entry level Java developer role. Basics of Core Java, OOPs, JDBC.",
+      "type": "Full-time",
+      "postedBy": 1
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer (React)",
+      "company": "Bright Web",
+      "location": "Remote",
+      "description": "React developer with Tailwind experience.",
+      "type": "Part-time",
+      "postedBy": 1
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "jobId": 1,
+      "name": "Alice",
+      "email": "alice@gmail.com",
+      "resumeLink": "https://example.com/resume/alice"
+    },
+    {
+      "id": 2,
+      "jobId": 1,
+      "name": "ROHAN PANDURANG NIUNGARE",
+      "email": "niungarerohan9@gmail.com",
+      "resumeLink": ""
+    }
+  ],
+  "tokens": [
+    {
+      "id": 1,
+      "userId": 1,
+      "accessToken": "demo-access-token",
+      "refreshToken": "demo-refresh-token"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzY1MzQ1NDE2LCJleHAiOjE3NjU5NTAyMTZ9.oa9rqvXInhbzgl25944XeklZI5vGRNEUJPulOZqFRzA"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDIyODA3LCJleHAiOjE3NjYwMjc2MDd9.wCT0xJMTv3EzoJTbHKf5ap5UstGyNssJOic0YczYmjc"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDIyODE1LCJleHAiOjE3NjYwMjc2MTV9.XE99w-LkAHE4KR7yHd8Ypb4cbpY0NERc0wdJm6P4FB8"
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDIzMjkzLCJleHAiOjE3NjYwMjgwOTN9.Zsy6wt206fAzWbsR8sLPhKUbyaf-xlj2C17YOiGWGFU"
+    },
+    {
+      "id": 6,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDIzNTgwLCJleHAiOjE3NjYwMjgzODB9.Xfr0x7_-1FsYnPM-MOfbDnNfoPv7nbvV3vcVdMAxJaI"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDI0ODU2LCJleHAiOjE3NjYwMjk2NTZ9.eJ6CzVy4aO3HrtnEW1vpIdQ5ByW2dlgcLBI4pfPH94M"
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDI3ODgxLCJleHAiOjE3NjYwMzI2ODF9.qGiqZDERmJuQeF3LgUYNTLkdpqhPM-lCwrWO6AYjqpg"
+    },
+    {
+      "id": 9,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDMwMTkzLCJleHAiOjE3NjYwMzQ5OTN9.PKoh4ziqFHsdaobrBXt6I7elJyXiMI2ySbjTienQ7R8"
+    },
+    {
+      "id": 10,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDMyMzI0LCJleHAiOjE3NjYwMzcxMjR9.y_XVICRGTAcL5zTyfeLXzgTubwosdAwJwxJ5dNQ938I"
+    },
+    {
+      "id": 11,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDMyNDQ0LCJleHAiOjE3NjYwMzcyNDR9.Yv8kHk9N2hPU4_7JAYbJC7mFmOoH1TvUKK-w7lk3m-g"
+    },
+    {
+      "id": 12,
+      "userId": 3,
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywiaWF0IjoxNzY1NDMzOTA2LCJleHAiOjE3NjYwMzg3MDZ9.HUZc8rphn1GIMr4itOyXbmqsfYRAOt-UbFia8155QQE"
+    }
+  ]
+}

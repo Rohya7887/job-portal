@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rohan Niungare",
+      "email": "rohan@example.com",
+      "password": "password123", 
+      "role": "employer"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Junior Java Developer",
+      "company": "Acme Soft",
+      "location": "Pune",
+      "description": "Entry level Java developer role. Basics of Core Java, OOPs, JDBC.",
+      "type": "Full-time",
+      "postedBy": 1
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer (React)",
+      "company": "Bright Web",
+      "location": "Remote",
+      "description": "React developer with Tailwind experience.",
+      "type": "Part-time",
+      "postedBy": 1
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "jobId": 1,
+      "name": "Alice",
+      "email": "alice@gmail.com",
+      "resumeLink": "https://example.com/resume/alice"
+    }
+  ],
+  "tokens": [
+    {
+      "id": 1,
+      "userId": 1,
+      "accessToken": "demo-access-token",
+      "refreshToken": "demo-refresh-token"
+    }
+  ]
+}
